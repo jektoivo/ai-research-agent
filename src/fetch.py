@@ -17,3 +17,4 @@ def fetch_papers(query, limit=5):
     for p in data.get("data", []):
         if p.get("abstract") and p.get("year", 0) >= 2020:
             papers.append(p)
+return papers
